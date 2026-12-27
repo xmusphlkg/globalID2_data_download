@@ -2,8 +2,8 @@
 
 This repository stores directly downloadable datasets for the GlobalID public site.
 
-- Generated at: `2026-12-19T00:00:00+00:00`
-- Country datasets: `326`
+- Generated at: `2026-12-26T00:00:00+00:00`
+- Country datasets: `598`
 - Disease datasets: `239`
 - Formats: CSV, JSON and XLSX
 - Partitioning: one file per country, disease and calendar window; unchanged cells are not rewritten
